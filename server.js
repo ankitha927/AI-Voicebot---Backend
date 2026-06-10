@@ -21,6 +21,11 @@ console.log("chatRoutes:", typeof chatRoutes);
 app.use(cors());
 app.use(express.json());
 
+app.get("/", (req, res) => {
+  res.send("Medical Assistant Backend is running");
+});
+
+
 app.use("/api/doctors", doctorRoutes);
 app.use("/api/slots", slotRoutes);
 app.use("/api/appointments", appointmentRoutes);
